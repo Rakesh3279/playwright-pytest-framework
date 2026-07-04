@@ -1,0 +1,11 @@
+playwright==1.47.0
+pytest==8.3.3
+pytest-playwright==0.5.2
+pytest-html==4.1.1
+pytest-xdist==3.6.1
+pytest-httpserver==1.1.0
+python-dotenv==1.0.1
+PyYAML==6.0.2
+faker==30.3.0
+axe-playwright-python==0.1.4
+pytest-playwright-visual-snapshot==1.4.0
